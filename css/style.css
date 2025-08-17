@@ -1,0 +1,49 @@
+.wrapper {
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.container {
+  /* overflow: scroll; */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+.row {
+  display: flex;
+  background: lightgoldenrodyellow;
+  width: 100%;
+  gap: 20px;
+  height: 120px;
+  box-shadow: 2px 2px 2px lightgray;
+  padding: 4px;
+}
+
+.col1 {
+  width: 120px;
+}
+
+.photo {
+  width: 100%;
+  object-fit: cover;
+}
+
+.col2 {
+  /* display: flex; */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.col2_upper {
+  overflow: scroll;
+}
+
+.col2_lower {
+  display: flex;
+  justify-content: end;
+}

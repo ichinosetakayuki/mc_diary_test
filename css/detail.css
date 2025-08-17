@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.date_box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.date_box_right {
+  display: flex;
+  gap: 10px;
+}
+
+.img_container {
+  display: flex;
+  gap: 20px;
+}
+
+.content_box {
+  width: 100%;
+}
+
+.img_box {
+  width: 25vw;
+}
+.img_box img {
+  width: 100%;
+  object-fit: cover;
+}
